@@ -1,0 +1,26 @@
+# 1. Databases (Never commit your local data)
+db.sqlite3
+db.sqlite3-journal
+
+# 2. Python cache files (Speeds up execution, completely useless on GitHub)
+__pycache__/
+*.py[cod]
+
+# 3. Virtual Environments (Your local Python packages)
+.venv/
+venv/
+env/
+ENV/
+
+# 4. Secret files (Where you keep private API keys and passwords)
+.env
+
+# 5. Media & Static files (User uploads and gathered asset files)
+media/
+staticfiles/
+static_root/
+
+# 6. Code Editors (Hidden settings for your code editor)
+.vscode/
+.idea/
+.DS_Store
